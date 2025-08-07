@@ -37,14 +37,10 @@ A comprehensive mobile application for browsing doctor profiles and booking medi
 
 ## 🛠️ Technical Stack
 
-- **Platform**: Mobile (Android/iOS)
-- **UI Framework**: Native mobile development
-- **Features**: 
-  - Contact integration
-  - Location services
-  - Real-time messaging
-  - Appointment scheduling
-
+- **Framework**: Flutter
+- **Language**: Dart
+- **Platform**: Cross-platform (Android/iOS)
+- 
 ## 📋 Current Features Showcase
 
 The app currently features:
@@ -58,29 +54,6 @@ The app currently features:
 
 ## 🚀 Getting Started
 
-### Prerequisites
-- Mobile development environment (Android Studio/Xcode)
-- Device with camera and location permissions
-- Internet connection for real-time features
-
-### Installation
-```bash
-# Clone the repository
-git clone https://github.com/yourusername/doctor-profile-app.git
-
-# Navigate to project directory
-cd doctor-profile-app
-
-# Install dependencies
-npm install
-# or
-flutter pub get
-
-# Run the application
-npm start
-# or
-flutter run
-```
 
 ## 📱 Usage
 
@@ -90,43 +63,6 @@ flutter run
 4. **Book Appointment**: Schedule visits through the booking system
 5. **Rate & Review**: Share your experience with other users
 
-## 🔧 Configuration
-
-### Environment Variables
-```env
-API_BASE_URL=https://your-api-endpoint.com
-GOOGLE_MAPS_API_KEY=your_google_maps_key
-FIREBASE_CONFIG=your_firebase_config
-```
-
-### Permissions Required
-- Phone access for calling functionality
-- Location services for finding nearby doctors
-- Camera for profile photos
-- Internet for real-time features
-
-## 📊 App Structure
-
-```
-src/
-├── components/
-│   ├── DoctorProfile/
-│   ├── ContactInfo/
-│   ├── BookingSystem/
-│   └── ChatInterface/
-├── screens/
-│   ├── ProfileScreen.js
-│   ├── BookingScreen.js
-│   └── ChatScreen.js
-├── services/
-│   ├── api.js
-│   ├── location.js
-│   └── notifications.js
-└── utils/
-    ├── helpers.js
-    └── constants.js
-```
-
 ## 🎨 Design Features
 
 - **Clean UI**: Modern, healthcare-focused design
@@ -134,35 +70,6 @@ src/
 - **Responsive**: Works across different screen sizes
 - **Color Scheme**: Medical blue theme with intuitive navigation
 - **Icons**: Clear, professional medical icons
-
-## 🔮 Future Enhancements
-
-- [ ] Multi-language support
-- [ ] Advanced search filters
-- [ ] Telemedicine integration
-- [ ] Insurance verification
-- [ ] Prescription management
-- [ ] Medical history tracking
-- [ ] Push notifications
-- [ ] Calendar integration
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
-
-## 📞 Support
-
-For support and questions:
-- Email: support@doctorprofileapp.com
-- Issues: [GitHub Issues](https://github.com/yourusername/doctor-profile-app/issues)
 
 ## 🙏 Acknowledgments
 
